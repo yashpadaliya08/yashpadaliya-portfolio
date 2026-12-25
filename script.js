@@ -307,10 +307,21 @@ document.addEventListener('DOMContentLoaded', () => {
       feedback.className = 'v3-feedback show';
 
       try {
-        const res = await fetch('/api/contact', {
+        const res = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ name, email, message: msg })
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json'
+          },
+          body: JSON.stringify({
+            access_key: '85298830-88c9-455f-aabf-748d6f85855a',
+            subject: `Portfolio Contact from ${name}`,
+            from_name: name,
+            replyto: email,
+            name,
+            email,
+            message: msg
+          })
         });
         const data = await res.json();
 
