@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /demo/
+Disallow: /demo-v2/
+Disallow: /demo-v3/
+
+Sitemap: https://yashpadaliya-portfolio.vercel.app/sitemap.xml

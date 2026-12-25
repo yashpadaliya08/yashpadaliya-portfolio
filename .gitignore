@@ -7,5 +7,19 @@ Thumbs.db
 
 # Gemini/IDE directories
 .gemini/
+.vscode/
+
+# Environment & deployment
+.env
+.env.local
+.vercel
+
+# Logs
+*.log
+
+# Local demo drafts
+demo/
+demo-v2/
+demo-v3/
 
 Yash_Padaliya_Resume.pdf
